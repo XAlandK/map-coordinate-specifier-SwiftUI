@@ -11,7 +11,7 @@ import SwiftUI
 struct Map_CoordinateApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ChoosingAndTestingPage()
         }
     }
 }
